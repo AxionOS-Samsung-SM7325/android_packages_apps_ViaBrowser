@@ -1,10 +1,9 @@
 android_app_import {
     name: "ViaBrowser",
-    owner: "via",
     apk: "ViaBrowser.apk",
 
     presigned: true,
-    certificate: "PRESIGNED",
+    preprocessed: true,
 
     dex_preopt: {
         enabled: false,
