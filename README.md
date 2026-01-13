@@ -3,4 +3,7 @@
 Prebuilt Via Browser for AOSP-based ROMs.
 
 ## Usage
-Add to product makefile:
+Add to product makefile: 
+
+device.mk:
+PRODUCT_PACKAGES += ViaBrowser
