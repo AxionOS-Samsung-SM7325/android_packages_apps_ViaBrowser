@@ -1,6 +1,10 @@
 android_app_import {
     name: "ViaBrowser",
     apk: "ViaBrowser.apk",
+    overrides: [
+        "Jelly",
+        "Browser2",
+    ],
 
     presigned: true,
     preprocessed: true,
